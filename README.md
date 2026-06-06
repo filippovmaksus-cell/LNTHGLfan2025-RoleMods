@@ -1,0 +1,1 @@
+LNTHGLfan2025 RoleMods" (v1.0.0) is the official manager for "LNTHGLfan2025 Roleplay 2". With a "Pizza Oven" theme, it organizes ".sb3" files for TurboWarp and Scratch. Featuring an automated update pipeline, this tool is built for speed and safety, providing a "safety-first" workflow. It is the best way to handle your mods.
